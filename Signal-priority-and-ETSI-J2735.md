@@ -6,7 +6,7 @@ With the release of SXL 1.1 for traffic lights, a dedicated signal priority comm
 
 ## Mapping between RSMP M0022/S0033 and ETSI/J2735
 
-In the future it is likely that a ETSI/J2735 <-> RSMP converter needs to be established as part of the NordicWay3 projectand therefore it is desirable the the standards match as closely together to avoid confusion. Therefore, RSMP Nordic suggests that any conversion between ETSI/J2735 should be done in the following manner:
+In the future it is likely that a ETSI/J2735 <-> RSMP converter needs to be established as part of the NordicWay3 project, and therefore it is desirable the standards match as closely as possible to avoid confusion. Therefore, RSMP Nordic suggests that any conversion between ETSI/J2735 should be done in the following manner:
 
 A comparison of the 's' field in the S0033 message:
 
