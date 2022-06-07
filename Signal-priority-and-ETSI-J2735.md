@@ -17,10 +17,10 @@ received    | requested
 queued	    | processing  	
 activated   | granted 	
 N/A         | watchOtherTraffic | E.g. all red
-completed.  | N/A
+completed   | N/A
 timeout	    | maxPresence  	| Prioirization never gets activated (queued for too long)
 rejected    | rejected  	
-cooldown    | reserviceLocked 	
+cooldown    | reserviceLocked 	| Prior conditions causes the priority request to be rejected. The controller requires the passage of time before another similar request will be accepted
 stale	    | N/A               | Priority active for too long without cancellation
 
 
