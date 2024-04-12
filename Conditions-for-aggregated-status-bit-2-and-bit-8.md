@@ -1,6 +1,6 @@
-Q: Under which conditions would a TLC transmit an aggregated status where bit 2
-is set to true *(No Communications)* or bit 8 *(The supervision system is not
-connected to the supervision system)*?
+_Q: Under which conditions would a TLC transmit an aggregated status where bit 2_
+_is set to true *(No Communications)* or bit 8 *(The supervision system is not_
+_connected to the supervision system)*?_
 
 A: The purpose of aggregated status is to give a basic overview of the status
 of a site from the perspective of the supervision system. The 8 status bits are
