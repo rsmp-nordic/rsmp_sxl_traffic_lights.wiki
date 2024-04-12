@@ -1,6 +1,6 @@
 # RSMP SXL for TLC wiki
 
 * [Signal priority and ETSI](https://github.com/rsmp-nordic/rsmp_sxl_traffic_lights/wiki/Signal-priority-and-ETSI-J2735)
-* Conditions for aggregated status bit 2 and bit 8
+* [Conditions for aggregated status bit 2 and bit 8](https://github.com/rsmp-nordic/rsmp_sxl_traffic_lights/wiki/Conditions-for-aggregated-status-bit-2-and-bit-8)
 * Statuses with argument 'intersection'
 * Command with argument 'intersection'
