@@ -1,5 +1,4 @@
-Q: S0007-S0013 and S0020 contain the return value 'intersection'.
-How does this argument work?
+_Q: S0007-S0013 and S0020 contain the return value 'intersection'. How does this argument work?_
 
 A: 'intersection' contain the individual intersections of the TLC returned
 as a comma separated list, e.g. "1,2,3". This applies to the corresponding
